@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArmCineZone - Premium Aggregator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Retro Minimalist Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Minimalist Background -->
+    <div class="cinematic-bg"></div>
+    <div class="overlay"></div>
+
+    <div class="main-container">
+        <!-- Header -->
+        <header>
+            <div class="brand">
+                <h1>ArmCine<span class="highlight">Zone</span></h1>
+            </div>
+
+        </header>
+
+        <!-- Search & Advanced Filters -->
+        <section class="control-panel glass-morphism">
+            <div class="search-bar">
+                <i data-lucide="search" class="search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search movies or cinemas...">
+            </div>
+
+            <div class="filters-grid">
+                <!-- Cinema Filter -->
+                <div class="filter-group">
+                    <label>Cinema</label>
+                    <select id="cinemaFilter">
+                        <option value="all">All Cinemas</option>
+                        <option value="Dalma Garden Mall">CinemaStar - Dalma Garden Mall</option>
+                        <option value="Rio Mall">CinemaStar - Rio Mall</option>
+                        <option value="Megamall">CinemaStar - Megamall</option>
+                        <option value="KinoPark">KinoPark</option>
+                        <option value="Moscow Cinema">Moscow Cinema</option>
+                    </select>
+                </div>
+
+                <!-- Movie Filter (Dynamic) -->
+                <div class="filter-group">
+                    <label>Movie</label>
+                    <select id="movieFilter">
+                        <option value="all">All Movies</option>
+                        <!-- Populated by JS -->
+                    </select>
+                </div>
+
+                <!-- Time Range -->
+                <div class="filter-group">
+                    <label>Time</label>
+                    <select id="timeFilter">
+                        <option value="all">Any Time</option>
+                        <option value="morning">Morning (10:00 - 14:00)</option>
+                        <option value="day">Day (14:00 - 18:00)</option>
+                        <option value="evening">Evening (18:00 - 22:00)</option>
+                        <option value="late">Late Night (22:00+)</option>
+                    </select>
+                </div>
+
+                <!-- Price Range -->
+                <div class="filter-group">
+                    <label>Price</label>
+                    <select id="priceFilter">
+                        <option value="all">Any Price</option>
+                        <option value="low">Under 2000 AMD</option>
+                        <option value="medium">2000 - 4000 AMD</option>
+                        <option value="high">4000+ AMD</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Apply Filters Button -->
+            <div class="apply-filters-container">
+                <button id="applyFiltersBtn" class="apply-filters-btn">
+                    <i data-lucide="filter" style="width:16px; margin-right:8px;"></i>
+                    Apply Filters
+                </button>
+                <button id="resetFiltersBtn" class="reset-filters-btn">
+                    Reset
+                </button>
+            </div>
+        </section>
+
+        <!-- Day Selection -->
+        <section class="day-tabs">
+            <button class="day-btn active" data-day="today">Today</button>
+            <button class="day-btn" data-day="tomorrow">Tomorrow</button>
+            <button class="day-btn" data-day="overmorrow">Overmorrow</button>
+        </section>
+
+        <!-- Content Grid -->
+        <main id="moviesGrid" class="movies-grid">
+            <div class="loading">
+                <div class="spinner"></div>
+                <span>Loading Details...</span>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

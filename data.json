@@ -1,0 +1,3775 @@
+{
+  "lastUpdated": "2025-12-25T14:21:22.190Z",
+  "movies": [
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "10:15",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Zootopia 2",
+      "time": "10:45",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/zootopia-2"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "11:00",
+      "date": "2025-12-25",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:00",
+      "date": "2025-12-25",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:15",
+      "date": "2025-12-25",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:30",
+      "date": "2025-12-25",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Zootopia 2",
+      "time": "11:30",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/zootopia-2"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "11:30",
+      "date": "2025-12-25",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "12:30",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:00",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:15",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "13:30",
+      "date": "2025-12-25",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:30",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:45",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:45",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "14:00",
+      "date": "2025-12-25",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "15:00",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "15:30",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "15:45",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "16:00",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Harry Potter and the Sorcerer's Stone ENG",
+      "time": "16:00",
+      "date": "2025-12-25",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/harry-potter-and-the-sorcerers-stone-eng"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "16:15",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "16:30",
+      "date": "2025-12-25",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "16:45",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "16:45",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "17:15",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "17:30",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "17:45",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "18:00",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "18:20",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130391?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "18:20",
+      "date": "2025-12-25",
+      "price": "5000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "18:30",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "18:35",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168949?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "18:45",
+      "date": "2025-12-25",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "19:00",
+      "date": "2025-12-25",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168944?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "19:00",
+      "date": "2025-12-25",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168944?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "19:05",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "19:10",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130386?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (ENG)",
+      "time": "19:10",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130386?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "19:15",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "19:15",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "19:15",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "19:20",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168959?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "19:20",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168959?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "19:30",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "19:30",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "19:30",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "19:40",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168970?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "19:40",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168970?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "19:40",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130397?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "19:40",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130397?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "19:45",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "20:00",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "20:00",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "20:15",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "20:15",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "20:20",
+      "date": "2025-12-25",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130381?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "20:20",
+      "date": "2025-12-25",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130381?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "20:30",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168955?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "20:30",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168955?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "20:30",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "20:40",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130392?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "20:40",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130392?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "20:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168950?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "20:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168950?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "21:00",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "21:10",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "21:10",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "21:15",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "21:20",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168960?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "21:20",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168960?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "21:30",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "21:35",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "21:45",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "21:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168966?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "21:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168966?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:00",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "22:05",
+      "date": "2025-12-25",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "22:15",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "22:15",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:15",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "22:15",
+      "date": "2025-12-25",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:30",
+      "date": "2025-12-25",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "22:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168945?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "22:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168945?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "22:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130393?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "22:50",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130393?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "22:55",
+      "date": "2025-12-25",
+      "price": "5500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "23:00",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130387?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "23:00",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130387?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "23:05",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168951?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "23:05",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168951?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "23:10",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "23:20",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168961?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "23:20",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168961?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "23:30",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168971?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "23:30",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168971?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "23:30",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130398?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "23:30",
+      "date": "2025-12-25",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130398?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Five Nights at Freddy's 2",
+      "time": "23:40",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "23:55",
+      "date": "2025-12-25",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "00:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "00:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "10:05",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "10:15",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "10:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Mall-napped",
+      "time": "10:25",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "10:45",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Zootopia 2",
+      "time": "10:45",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/zootopia-2"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "11:00",
+      "date": "2025-12-26",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:00",
+      "date": "2025-12-26",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "11:10",
+      "date": "2025-12-26",
+      "price": "3500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:15",
+      "date": "2025-12-26",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "11:20",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:30",
+      "date": "2025-12-26",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Zootopia 2",
+      "time": "11:30",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/zootopia-2"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "11:30",
+      "date": "2025-12-26",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "12:10",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "12:20",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "12:30",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "12:45",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:00",
+      "date": "2025-12-26",
+      "price": "3500 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:00",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "13:15",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:15",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "13:25",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "13:25",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "13:30",
+      "date": "2025-12-26",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:30",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:45",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:45",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "14:00",
+      "date": "2025-12-26",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "14:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Mall-napped",
+      "time": "14:30",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "15:00",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The Armenian Job",
+      "time": "15:05",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "15:15",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "15:25",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "15:30",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "15:45",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "16:00",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Harry Potter and the Sorcerer's Stone ENG",
+      "time": "16:00",
+      "date": "2025-12-26",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/harry-potter-and-the-sorcerers-stone-eng"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "16:15",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "16:20",
+      "date": "2025-12-26",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "16:30",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "16:30",
+      "date": "2025-12-26",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "16:45",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "16:45",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "16:50",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "17:15",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "17:15",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "17:30",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "17:30",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "17:30",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Mall-napped",
+      "time": "17:40",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "17:45",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "18:00",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "18:20",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130391?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "18:20",
+      "date": "2025-12-26",
+      "price": "5000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "18:30",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "18:35",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168949?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "18:45",
+      "date": "2025-12-26",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "19:00",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168944?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "19:00",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168944?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "19:05",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "19:10",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130386?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (ENG)",
+      "time": "19:10",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130386?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "19:15",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "19:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "19:15",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "19:20",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168959?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "19:20",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168959?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "19:30",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "19:30",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "19:30",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "19:40",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168970?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "19:40",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168970?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "19:40",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130397?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "19:40",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130397?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "19:45",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "20:00",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "20:00",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "20:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "20:15",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "20:20",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130381?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "20:20",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130381?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "20:30",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168955?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "20:30",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168955?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "20:30",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "20:40",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130392?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "20:40",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130392?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "20:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168950?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "20:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168950?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "21:00",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "21:10",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "21:10",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "21:15",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "21:20",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168960?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "21:20",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168960?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "21:30",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "21:35",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "21:45",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "21:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168966?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "21:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168966?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:00",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "22:05",
+      "date": "2025-12-26",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "22:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "22:15",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:15",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "22:15",
+      "date": "2025-12-26",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:30",
+      "date": "2025-12-26",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "22:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168945?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "22:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168945?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "22:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130393?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "22:50",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130393?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "22:55",
+      "date": "2025-12-26",
+      "price": "5500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "23:00",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130387?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "23:00",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130387?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "23:05",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168951?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Թանկարժեք տղաները (ARM)",
+      "time": "23:05",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168951?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "23:10",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "23:20",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168961?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "23:20",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168961?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Սպունգ Բոբը կինոյում։ Քառակուսի տաբատների փնտրտուքներով (RUS)",
+      "time": "23:30",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168971?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Ավատար։ Հուր և մոխիր (RUS)",
+      "time": "23:30",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168971?cinema=dalma&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Կենդանապոլիս 2 (RUS)",
+      "time": "23:30",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130398?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Անակոնդա (RUS)",
+      "time": "23:30",
+      "date": "2025-12-26",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130398?cinema=mega&lang=hy"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Five Nights at Freddy's 2",
+      "time": "23:40",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "23:55",
+      "date": "2025-12-26",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "00:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "00:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "10:05",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "10:15",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "10:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Mall-napped",
+      "time": "10:25",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "10:45",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Zootopia 2",
+      "time": "10:45",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/zootopia-2"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "11:00",
+      "date": "2025-12-27",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:00",
+      "date": "2025-12-27",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "11:10",
+      "date": "2025-12-27",
+      "price": "3500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:15",
+      "date": "2025-12-27",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "11:20",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "11:30",
+      "date": "2025-12-27",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Zootopia 2",
+      "time": "11:30",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/zootopia-2"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "11:30",
+      "date": "2025-12-27",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "12:10",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "12:20",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "12:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "12:45",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:00",
+      "date": "2025-12-27",
+      "price": "3500 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:00",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "13:15",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:15",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "13:25",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "13:25",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "13:30",
+      "date": "2025-12-27",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:30",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "13:45",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "13:45",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "14:00",
+      "date": "2025-12-27",
+      "price": "1000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "14:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Mall-napped",
+      "time": "14:30",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "15:00",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The Armenian Job",
+      "time": "15:05",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "15:15",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "15:25",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "15:30",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "15:45",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "16:00",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Harry Potter and the Sorcerer's Stone ENG",
+      "time": "16:00",
+      "date": "2025-12-27",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/harry-potter-and-the-sorcerers-stone-eng"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "16:15",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "16:20",
+      "date": "2025-12-27",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "16:30",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "16:30",
+      "date": "2025-12-27",
+      "price": "4000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "16:45",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "A Winter’s Song",
+      "time": "16:45",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/a-winters-song"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "16:50",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "17:15",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "17:15",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-spongebob-movie-search-for-squarepants"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "17:30",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "17:30",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "17:30",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Mall-napped",
+      "time": "17:40",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "17:45",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "18:00",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "18:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130391?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "18:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130391?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "18:20",
+      "date": "2025-12-27",
+      "price": "5000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "18:30",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "18:35",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168949?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "18:35",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168949?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "18:45",
+      "date": "2025-12-27",
+      "price": "1500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "19:00",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168944?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "19:00",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168944?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "19:00",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168944?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "The SpongeBob Movie: Search for SquarePants",
+      "time": "19:05",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "19:10",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130386?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "19:10",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130386?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Avatar: Fire and Ash (ENG)",
+      "time": "19:10",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130386?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "19:15",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "19:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "19:15",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "19:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168959?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "19:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168959?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Precious Boys (ARM)",
+      "time": "19:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168959?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "19:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "19:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "19:30",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "19:40",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168970?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "19:40",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168970?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "19:40",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168970?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "19:40",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130397?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "19:40",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130397?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "19:40",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130397?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "19:45",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Zootopia 2",
+      "time": "20:00",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "20:00",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "20:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Precious Boys",
+      "time": "20:15",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/precious-boys"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "20:20",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130381?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "20:20",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130381?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "20:20",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130381?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "20:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168955?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "20:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168955?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "20:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168955?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Avatar: Fire and Ash",
+      "time": "20:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/avatar-fire-and-ash"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "20:40",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130392?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "20:40",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130392?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Anakonda (RUS)",
+      "time": "20:40",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130392?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "20:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168950?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "20:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168950?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Anakonda (RUS)",
+      "time": "20:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168950?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "21:00",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "21:10",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "21:10",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "21:15",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "21:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168960?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "21:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168960?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Precious Boys (ARM)",
+      "time": "21:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168960?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "21:30",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "21:35",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Anaconda",
+      "time": "21:45",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/anaconda"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "21:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168966?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "21:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168966?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Anakonda (RUS)",
+      "time": "21:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168966?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:00",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "22:05",
+      "date": "2025-12-27",
+      "price": "4500 AMD",
+      "language": "ENG",
+      "format": "3D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Precious Boys",
+      "time": "22:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "ԾՈՒ+",
+      "time": "22:15",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:15",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "Mall-napped",
+      "time": "22:15",
+      "date": "2025-12-27",
+      "price": "2000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/mall-napped"
+    },
+    {
+      "cinema": "Moscow Cinema",
+      "movie": "The Armenian Job",
+      "time": "22:30",
+      "date": "2025-12-27",
+      "price": "2500 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://www.moscowcinema.com/en/ongoing/the-armenian-job"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "22:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168945?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "22:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168945?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "22:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168945?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "22:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130393?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "22:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130393?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Precious Boys (ARM)",
+      "time": "22:50",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130393?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "22:55",
+      "date": "2025-12-27",
+      "price": "5500 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "23:00",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130387?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "23:00",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130387?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "23:00",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130387?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "23:05",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168951?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "23:05",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168951?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Precious Boys (ARM)",
+      "time": "23:05",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ARM",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168951?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Anaconda",
+      "time": "23:10",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "23:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168961?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "23:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168961?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Anakonda (RUS)",
+      "time": "23:20",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168961?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "23:30",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168971?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "The SpongeBob Movie: Search for SquarePants (RUS)",
+      "time": "23:30",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168971?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Dalma Garden Mall",
+      "movie": "Avatar: Fire and Ash (RUS)",
+      "time": "23:30",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/168971?cinema=dalma&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Screenings — 25 Dec 2025",
+      "time": "23:30",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130398?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Zootopia 2 (RUS)",
+      "time": "23:30",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130398?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "Megamall",
+      "movie": "Anakonda (RUS)",
+      "time": "23:30",
+      "date": "2025-12-27",
+      "price": "6000 AMD",
+      "language": "RUS",
+      "format": "2D",
+      "link": "https://pay.cinemastar.am/130398?cinema=mega&lang=en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Five Nights at Freddy's 2",
+      "time": "23:40",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    },
+    {
+      "cinema": "KinoPark",
+      "movie": "Avatar: Fire and Ash",
+      "time": "23:55",
+      "date": "2025-12-27",
+      "price": "3000 AMD",
+      "language": "ENG",
+      "format": "2D",
+      "link": "https://kinopark.am/en"
+    }
+  ]
+}

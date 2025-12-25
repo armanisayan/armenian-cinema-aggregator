@@ -1,0 +1,152 @@
+# ArmCineZone - Features & Presentation
+
+## Project Overview
+ArmCineZone is a premium, automated web aggregator that collects movie schedules from Armenia's top cinemas (CinemaStar Dalma/Rio/Megamall, KinoPark, Moscow Cinema) and presents them in a unified, modern interface.
+
+---
+
+## Key Features
+
+### 1. Smart Filtering Engine - ENHANCED
+Users can find their perfect screening instantly using 5 layers of filters:
+- **Cinema Selection**: Filter by specific locations:
+  - CinemaStar - Dalma Garden Mall
+  - CinemaStar - Rio Mall
+  - CinemaStar - Megamall
+  - KinoPark
+  - Moscow Cinema
+- **Movie Dropdown**: A dynamic list of all currently showing movies (automatically populated from scraped data).
+- **Time Ranges**: Smart buckets like "Morning (10:00-14:00)", "Day (14:00-18:00)", "Evening (18:00-22:00)", and "Late Night (22:00+)".
+- **Price Brackets**: Filter by budget:
+  - Low: Under 2000 AMD
+  - Medium: 2000-4000 AMD
+  - High: 4000+ AMD
+- **Search Bar**: Real-time search for specific movie titles or cinema names.
+
+**NEW: Apply Filters Button**
+- Filters (Cinema, Movie, Time, Price) are now "pending" until you click "Apply Filters".
+- This allows you to set multiple filters before applying them all at once.
+- Search bar still updates immediately for instant feedback.
+- "Reset" button clears all filters instantly.
+
+### 2. Multi-Day & Multi-Language Support - FIXED
+- **3-Day Schedule**: Seamlessly toggle between Today, Tomorrow, and Overmorrow.
+  - **FIXED**: Now correctly shows schedules for all three days from all cinemas.
+  - **FIXED**: CinemaStar and KinoPark now properly scrape tomorrow and overmorrow dates.
+- **Bilingual UI**: Switch between Armenian (AM) and English (EN) interfaces instantly.
+  - **FIXED**: Language buttons now properly filter movies based on the language they were scraped from.
+  - Shows only movies from Armenian version when AM is selected, English version when EN is selected.
+
+### 3. "Dark Cinema" Premium Design
+- **Immersive Atmosphere**: Animated background spotlights and subtle pattern effects create a cinema ambiance.
+- **Glassmorphism**: Modern, frosted-glass control panels.
+- **Ticket-Style Cards**: Movie schedules are presented as sleek digital tickets with hover effects.
+- **Responsive Design**: Works beautifully on desktop, tablet, and mobile devices.
+
+### 4. Automated Daily Updates - ENHANCED
+- **Zero Maintenance**: The system runs a background "Cron Job" at midnight every day to scrape fresh data from all cinema websites automatically.
+- **Robust Scraper**: Custom-built scraping engine that handles unique structures of different cinema websites.
+  - **IMPROVED**: Now uses multiple selector patterns and fallback logic for better reliability.
+  - **FIXED**: Properly extracts movies from all CinemaStar locations (Dalma, Rio, Megamall).
+  - **FIXED**: Correctly scrapes all three days (Today, Tomorrow, Overmorrow) from all cinemas.
+
+### 5. Real-Time Cleanup - NEW
+- **Automatic Past Movie Removal**: 
+  - Server-side: Every 5 minutes, automatically removes movies that have already started or passed from the database.
+  - Client-side: Real-time filtering hides past movies when viewing "Today" schedule.
+  - Ensures users never see outdated or unavailable screenings.
+- **Smart Time Detection**: Uses Armenian time (UTC+4) to accurately determine if a movie has passed.
+
+---
+
+## Implementation Plan (How it was built)
+
+### Phase 1: Architecture
+We chose **Node.js** for the backend (speed and scalability) and **Puppeteer** for the scraper (ability to handle complex, dynamic websites).
+
+### Phase 2: The Scraper Logic
+We reverse-engineered the websites of CinemaStar (3 locations), KinoPark, and Moscow Cinema to understand how they load data.
+- **Challenge**: Each cinema has a different structure and dynamic content loading.
+- **Solution**: Implemented robust scraping with multiple selector patterns and fallback logic.
+- **Challenge**: KinoPark hides details behind clicks.
+- **Solution**: Automated "Click-and-Read" bot that simulates user interaction to extract hidden showtimes.
+- **Challenge**: Date tabs were hard to find and click reliably.
+- **Solution**: Multiple selector patterns, text matching, and position-based detection with proper wait times.
+
+### Phase 3: The Frontend Experience
+We built a custom Design System using CSS Variables.
+- **Focus**: Visual Hierarchy. The "Time" is the most important element, so it's the largest.
+- **Result**: A responsive grid that looks great on Mobile and Desktop.
+- **Enhancement**: Added "Apply Filters" button for better user control.
+
+### Phase 4: Automation & Cleanup
+- **Daily Scraping**: Set up a local server schedule using `node-cron` to ensure fresh data every day.
+- **Periodic Cleanup**: Added 5-minute interval cleanup to remove past movies automatically.
+- **Real-Time Filtering**: Client-side filtering ensures past movies are hidden immediately.
+
+---
+
+## Technical Highlights
+
+### Robust Scraping
+- **Multiple Selector Patterns**: If one selector fails, the scraper tries alternatives.
+- **Fallback Logic**: Even if page structure changes, the scraper can still find movies.
+- **Proper Wait Times**: Waits 4-5 seconds after clicking date tabs to ensure content loads.
+- **Error Handling**: Continues scraping even if individual elements fail.
+
+### Smart Filtering
+- **Two-State System**: Pending filters vs. Active filters for better UX.
+- **Immediate Search**: Search bar updates instantly for responsive feel.
+- **Delayed Filters**: Cinema, Movie, Time, Price only apply when user clicks "Apply".
+- **Real-Time Cleanup**: Past movies are filtered out automatically.
+
+### Performance
+- **Efficient Data Structure**: Movies stored in JSON with minimal redundancy.
+- **Client-Side Filtering**: Fast filtering without server requests.
+- **Periodic Cleanup**: Keeps data.json small and fast to load.
+
+---
+
+## Recent Improvements & Fixes
+
+### ✅ Fixed Issues
+1. **CinemaStar Rio Mall and Megamall**: Movies now properly extracted from all three CinemaStar locations.
+2. **Tomorrow/Overmorrow Schedules**: All cinemas now correctly show schedules for all three days.
+3. **Language Toggle**: AM/EN buttons now properly filter movies by source language.
+4. **Filter Application**: Time and Price filters now work correctly and only apply when "Apply Filters" is clicked.
+5. **Past Movie Removal**: Automatic cleanup every 5 minutes removes movies that have already started.
+
+### 🎨 UI Enhancements
+- Added "Apply Filters" button with icon.
+- Added "Reset Filters" button.
+- Improved cinema filter options (now shows specific locations).
+- Better visual feedback for active filters.
+
+### 🔧 Technical Improvements
+- Improved scraper reliability with multiple selector patterns.
+- Better error handling and logging.
+- Optimized wait times for content loading.
+- Enhanced movie title extraction (filters out invalid titles).
+
+---
+
+## How to Use
+
+1. **Select Language**: Click "AM" for Armenian or "EN" for English interface.
+2. **Choose Day**: Click "Today", "Tomorrow", or "Overmorrow" to view schedules.
+3. **Set Filters** (optional):
+   - Select Cinema, Movie, Time Range, or Price Range.
+   - Click "Apply Filters" to see results.
+   - Click "Reset" to clear all filters.
+4. **Search**: Type in the search bar for instant results (no Apply button needed).
+5. **View Results**: Movies are sorted by time (earliest to latest).
+6. **Click Movie Card**: Opens the cinema's booking page in a new tab.
+
+---
+
+## Future Enhancements (Potential)
+- Email notifications for favorite movies.
+- Calendar view for scheduling.
+- Price comparison across cinemas.
+- Movie ratings and reviews integration.
+- Favorite cinemas/movies list.

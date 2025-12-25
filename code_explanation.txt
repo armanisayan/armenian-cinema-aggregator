@@ -1,0 +1,181 @@
+# Project Code Explanation
+
+This document explains the structure and logic of the Armenian Cinema Aggregator "ArmCineZone".
+
+## 1. Project Structure
+- **server.js**: The Brain. This is the Node.js server that serves the website and manages the daily data updates and periodic cleanup.
+- **scraper.js**: The Worker. This script visits cinema websites and extracts movie data from all three cinemas (CinemaStar Dalma/Rio/Megamall, KinoPark, Moscow Cinema).
+- **public/**: The Face. Contains the website files visible to the user.
+    - **index.html**: The Skeleton of the website.
+    - **style.css**: The Skin (Design & Animation).
+    - **script.js**: The Muscles (Logic & Interactivity).
+- **data.json**: The Memory. Stores the scraped movie schedule.
+
+---
+
+## 2. Key Code Breakdown
+
+### A. The Scraper (`scraper.js`)
+This file uses `puppeteer`, a tool that controls a hidden Chrome browser to visit websites.
+
+**Key Function:** `scrapeCinemaStar(page, cinemaName, url, languageCode)`
+- It visits the specific CinemaStar URL (Dalma Garden Mall, Rio Mall, or Megamall).
+- **IMPROVED**: It now uses multiple selector patterns to find date tabs, making it more robust.
+- It loops through 3 days (Today, Tomorrow, Overmorrow):
+  1. Tries multiple methods to find and click the date tab (improved fallback logic).
+  2. Waits for movies to load (4 seconds for proper content loading).
+  3. Uses improved movie extraction with multiple selector patterns:
+     - First tries to find headings (h1, h2, h3) or links with large text.
+     - Falls back to finding elements with movie-like text patterns.
+     - Filters out dates, times, prices, and navigation items.
+  4. Scrapes sessions by finding time buttons near movie titles.
+  5. Extracts time, price, format (2D/3D), and links.
+- **FIXED**: Now properly extracts movies from all three CinemaStar locations (Dalma, Rio, Megamall).
+- **FIXED**: Now correctly clicks date tabs to get tomorrow and overmorrow schedules.
+
+**Key Function:** `scrapeKinoPark(page, languageCode)`
+- **IMPROVED**: Uses multiple selector patterns to find date tabs and movie items.
+- Loops through 3 days (Today, Tomorrow, Overmorrow):
+  1. **FIXED**: Improved date tab clicking with better fallback logic.
+  2. Waits 5 seconds after clicking date tabs for content to load.
+  3. Clicks each movie card to reveal hidden schedule details.
+  4. Extracts movie title using multiple methods (specific selectors, then fallback).
+  5. Scrapes session cards with time, price, and format information.
+- **FIXED**: Now correctly gets schedules for all three days.
+
+**Key Function:** `scrapeMoscow(page, languageCode)`
+- This was already working correctly.
+- Visits Moscow Cinema website.
+- Finds date buttons (red-underlined dates).
+- Clicks through Today, Tomorrow, Overmorrow.
+- Extracts movie information from table rows.
+
+**Helper Functions:**
+- `isValidTitle(title)`: Filters out invalid titles like durations ("2h 10m") or pure numbers.
+- `getDateString(dayOffset)`: Calculates the date string for today (0), tomorrow (1), or overmorrow (2) in Armenian time (UTC+4).
+- `cleanText(text)`: Removes extra whitespace from text.
+
+### B. The Server (`server.js`)
+- **`app.get('/api/movies', ...)`**: This is an "End Point". When the frontend asks for movies, this function reads `data.json` and sends it back.
+- **`cron.schedule('0 0 * * *', ...)`**: This is a "Timer". It tells the server to run the scraper every day at midnight (00:00) automatically.
+- **`cron.schedule('*/5 * * * *', ...)`**: **NEW**: Runs every 5 minutes to remove past movies from data.json. This ensures users never see movies that have already started or passed.
+- **`removePastMovies()`**: **NEW FUNCTION**: 
+  - Reads data.json.
+  - Filters out movies that are in the past (based on Armenian time).
+  - For today's movies, checks if the showtime has already passed.
+  - Saves the cleaned data back to data.json.
+  - This keeps the data fresh without needing a full scrape.
+
+### C. The Frontend Logic (`script.js`)
+This is where the magic happens in the browser.
+
+**State Management - IMPROVED**
+We now use TWO state objects:
+```javascript
+// Active filters (what's currently applied and showing)
+let activeFilters = {
+    search: '',     // Text typed in search bar
+    cinema: 'all',  // Selected cinema
+    movie: 'all',   // Selected movie dropdown
+    time: 'all',    // Time range (Morning, Evening, etc)
+    price: 'all',   // Price bracket
+    day: 'today',   // Selected day
+    lang: 'AM'      // Selected language (AM/EN)
+};
+
+// Pending filters (what user is selecting, not yet applied)
+let pendingFilters = {
+    // Same structure as activeFilters
+};
+```
+
+**Why Two States?**
+- **FIXED**: Filters (Cinema, Movie, Time, Price) now only apply when the user clicks "Apply Filters" button.
+- Search bar still updates immediately for better user experience.
+- Day and Language buttons apply immediately (they're view changes, not filters).
+
+**The Render Function - IMPROVED**
+1. **Filtering**: Uses `activeFilters` (not `pendingFilters`) to filter movies:
+   - Language filter: Checks `item.siteLang` matches `activeFilters.lang`.
+   - **FIXED**: Cinema filter now uses improved matching (checks if cinema name includes filter or vice versa).
+   - Day filter: Matches absolute date.
+   - Search: Searches in movie title and cinema name.
+   - Movie, Time, Price filters: Standard matching.
+2. **Real-time Filtering**: **NEW**: Automatically hides past movies for "Today":
+   - Calculates current Armenian time.
+   - For today's movies, compares movie time with current time.
+   - Hides movies that have already started or passed.
+3. **Sorting**: Sorts remaining movies by time (earliest to latest).
+4. **Drawing**: Creates HTML cards for each movie and puts them on the screen.
+
+**Event Listeners - IMPROVED**
+- **Search bar**: Updates immediately (better UX).
+- **Cinema, Movie, Time, Price dropdowns**: Update `pendingFilters` only (not applied until button click).
+- **Day buttons**: Apply immediately (updates both `activeFilters` and `pendingFilters`).
+- **Language buttons (AM/EN)**: **FIXED** - Now apply immediately and properly filter movies by `siteLang`.
+- **Apply Filters button**: **NEW** - Copies `pendingFilters` to `activeFilters` and calls `render()`.
+- **Reset Filters button**: **NEW** - Resets all filters to 'all' and updates UI.
+
+**Auto-Refresh**
+- **Client-side**: Every 5 minutes, calls `render()` to update the display (hides newly past movies).
+- **Server-side**: Every 5 minutes, `removePastMovies()` cleans data.json.
+
+### D. The Design (`style.css`)
+- **Variables (`:root`)**: We define colors (Rose, Gold, Dark) in one place so they are easy to change.
+- **Glassmorphism**: The `.glass-morphism` class creates that modern, semi-transparent frosted glass effect using `backdrop-filter: blur()`.
+- **Cinematic Background**: We use `radial-gradient` and `@keyframes` animation to make the background pulse slowly, like a spotlight in a dark cinema.
+- **Apply Filters Button**: **NEW** - Styled with primary color, hover effects, and icon support.
+- **Reset Filters Button**: **NEW** - Transparent style with border, matches the minimalist design.
+
+---
+
+## 3. How to Modify
+- **To add a cinema**: You would need to add its URL to the `CINEMAS` list in `scraper.js` and write a specific function to scrape it.
+- **To change colors**: Go to `style.css` and change the `--primary` color at the top.
+- **To change refresh interval**: In `server.js`, change `'*/5 * * * *'` to `'*/10 * * * *'` for 10 minutes, or any other cron expression.
+- **To adjust filter behavior**: In `script.js`, modify which filters apply immediately vs. requiring the Apply button.
+
+---
+
+## 4. Recent Fixes (What Was Broken and How It Was Fixed)
+
+### Issue 1: CinemaStar Rio Mall and Megamall movies not showing
+**Problem**: The scraper wasn't finding movies correctly for Rio and Megamall locations.
+**Fix**: 
+- Improved movie title extraction with multiple selector patterns.
+- Added fallback logic to find movies even if the page structure changes.
+- Better session container detection (looks in parent elements, siblings, etc.).
+- Improved time and price extraction with better regex patterns.
+
+### Issue 2: Only today's schedule showing for CinemaStar and KinoPark
+**Problem**: Date tab clicking wasn't working, so only today's movies were scraped.
+**Fix**:
+- Improved date tab detection with multiple selector patterns.
+- Added fallback logic to find date buttons even if classes change.
+- Increased wait times after clicking date tabs (4-5 seconds) for content to load.
+- Better error handling - continues scraping even if a date tab can't be clicked.
+
+### Issue 3: Language buttons (AM/EN) not working
+**Problem**: Language filter wasn't properly filtering movies.
+**Fix**:
+- Language buttons now immediately update `activeFilters.lang`.
+- Filter logic checks `item.siteLang` against `activeFilters.lang`.
+- Both states (active and pending) are updated when language changes.
+
+### Issue 4: Time and Price filters not working, no Apply button
+**Problem**: Filters applied immediately, but user wanted them to only apply after clicking a button.
+**Fix**:
+- Split state into `activeFilters` and `pendingFilters`.
+- Filters (Cinema, Movie, Time, Price) update `pendingFilters` only.
+- Added "Apply Filters" button that copies `pendingFilters` to `activeFilters`.
+- Added "Reset Filters" button to clear all filters.
+- Search still updates immediately for better UX.
+
+### Issue 5: Past movies not being removed
+**Problem**: Movies that already started were still showing.
+**Fix**:
+- Added `removePastMovies()` function in `server.js`.
+- Runs every 5 minutes via cron job.
+- Filters out movies from past dates.
+- For today's movies, compares time with current time.
+- Client-side also filters past movies in real-time during render.
